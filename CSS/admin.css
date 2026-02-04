@@ -1,0 +1,159 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI",Tahoma,sans-serif;
+}
+
+body{
+    background:#f4f6fa;
+}
+
+/* LAYOUT */
+.container{
+    display:flex;
+    min-height:100vh;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:260px;
+    background:#3c4a5d;
+    color:#fff;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+.sidebar-top{
+    padding:30px 25px;
+}
+
+.profile{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:40px;
+}
+
+.avatar{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+    background:#ddd;
+}
+
+.profile-info h4{
+    font-size:15px;
+}
+
+.online{
+    color:#2bff00;
+    font-size:13px;
+}
+
+.menu a{
+    display:block;
+    padding:14px 10px;
+    color:#fff;
+    text-decoration:none;
+    border-bottom:1px solid rgba(255,255,255,.2);
+}
+
+.menu a:hover,
+.menu a.active{
+    background:rgba(255,255,255,.1);
+}
+
+/* SIDEBAR BOTTOM */
+.sidebar-bottom{
+    padding:20px;
+    display:flex;
+    justify-content:space-between;
+}
+
+.btn{
+    border:none;
+    padding:8px 14px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:13px;
+}
+
+.btn-settings{
+    background:#fff;
+}
+
+.btn-logout{
+    background:#fff;
+    color:red;
+    border:1px solid red;
+}
+
+/* MAIN */
+.main{
+    flex:1;
+    background:#fff;
+}
+
+/* TOPBAR */
+.topbar{
+    padding:18px 35px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 2px 8px rgba(0,0,0,.15);
+}
+
+.brand{
+    font-size:22px;
+    font-style:italic;
+    font-weight:700;
+}
+
+.top-avatar{
+    width:35px;
+    height:35px;
+    border-radius:50%;
+    background:#ddd;
+}
+
+/* CONTENT */
+.content{
+    padding:35px;
+}
+
+.content h2{
+    font-size:26px;
+    margin-bottom:8px;
+}
+
+.content p{
+    color:#555;
+}
+
+/* TABLE */
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:25px;
+}
+
+th,td{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+    text-align:left;
+}
+
+th{
+    background:#f0f2f5;
+}
+
+.approve{color:green;font-weight:bold;}
+.pending{color:orange;font-weight:bold;}
+.reject{color:red;font-weight:bold;}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .sidebar{display:none;}
+}
